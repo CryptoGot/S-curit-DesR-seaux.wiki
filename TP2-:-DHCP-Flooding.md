@@ -130,7 +130,10 @@ write memory
 ```
 
 ### IT-01
+si vous êtes en Ubuntu-vnc allez dans la console du pc
 ```
+sudo nano /etc/network/interfaces
+
 auto eth0
 iface eth0 inet static
     address 10.1.0.1
@@ -140,11 +143,15 @@ iface eth0 inet static
 ```
 
 ### RED-01
+si vous êtes en Ubuntu-vnc allez dans la console du pc
 ```
+sudo nano /etc/network/interfaces
+
+
 auto eth0
 iface eth0 inet static
     address 10.1.0.100
     netmask 255.255.255.0
     gateway 10.1.0.254
-    up echo nameserver 1.1.1.1 >> /etc/resolv.conf
+    up echo nameserver 1.1.1.1 > /etc/resolv.conf
 ```
