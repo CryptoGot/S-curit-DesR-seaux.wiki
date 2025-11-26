@@ -134,8 +134,8 @@ si vous êtes en Ubuntu-vnc allez dans la console du pc
 ```
 sudo nano /etc/network/interfaces
 
-auto eth0
-iface eth0 inet static
+auto ens3
+iface ens3 inet static
     address 10.1.0.1
     netmask 255.255.255.0
     gateway 10.1.0.254
@@ -148,8 +148,8 @@ si vous êtes en Ubuntu-vnc allez dans la console du pc
 sudo nano /etc/network/interfaces
 
 
-auto eth0
-iface eth0 inet static
+auto ens3
+iface ens3 inet static
     address 10.1.0.100
     netmask 255.255.255.0
     gateway 10.1.0.254
